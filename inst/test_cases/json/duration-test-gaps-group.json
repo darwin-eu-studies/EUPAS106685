@@ -1,0 +1,82 @@
+{
+  "cdm.person": [
+    {
+      "_comment": "male person that is old enough to enter, has long observation time, has a MDD,starts on SSRI for 30 days, then has another ssri after a 5 day gap, another ssri after a 6 day gap, another after a 10 day gap, and another ssri after a 20 day gap. This person is used to test gap logic in the study. ssris are different each time.",
+      "person_id": 4,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1985,
+      "race_concept_id": 0,
+      "ethnicity_concept_id": 0
+    }
+  ],
+  "cdm.observation_period": [
+    {
+      "observation_period_id": 4,
+      "person_id": 4,
+      "observation_period_start_date": "2012-01-01",
+      "observation_period_end_date": "2016-01-01",
+      "period_type_concept_id": 0
+    }
+  ],
+  "cdm.drug_exposure": [
+    {
+      "drug_exposure_id": 4,
+      "person_id": 4,
+      "drug_concept_id": 797617,
+      "quantity": 60,
+      "days_supply": 30,
+      "drug_exposure_start_date": "2013-12-01",
+      "drug_exposure_end_date": "2013-12-31",
+      "drug_type_concept_id": 0
+    },
+    {
+      "drug_exposure_id": 4,
+      "person_id": 4,
+      "drug_concept_id": 19127046,
+      "quantity": 5,
+      "days_supply": 30,
+      "drug_exposure_start_date": "2014-01-05",
+      "drug_exposure_end_date": "2014-01-10",
+      "drug_type_concept_id": 0
+    },
+    {
+      "drug_exposure_id": 4,
+      "person_id": 4,
+      "drug_concept_id": 19127038,
+      "quantity": 60,
+      "days_supply": 30,
+      "drug_exposure_start_date": "2014-01-16",
+      "drug_exposure_end_date": "2014-01-20",
+      "drug_type_concept_id": 0
+    },
+    {
+      "drug_exposure_id": 4,
+      "person_id": 4,
+      "drug_concept_id": 19127044,
+      "quantity": 60,
+      "days_supply": 30,
+      "drug_exposure_start_date": "2014-01-30",
+      "drug_exposure_end_date": "2014-02-01",
+      "drug_type_concept_id": 0
+    },
+    {
+      "drug_exposure_id": 4,
+      "person_id": 4,
+      "drug_concept_id": 19127042,
+      "quantity": 60,
+      "days_supply": 30,
+      "drug_exposure_start_date": "2014-02-22",
+      "drug_exposure_end_date": "2014-03-01",
+      "drug_type_concept_id": 0
+    }
+  ],
+  "cdm.condition_occurrence": [
+    {
+      "condition_occurrence_id": 4,
+      "person_id": 4,
+      "condition_concept_id": 4282316,
+      "condition_start_date": "2013-11-05",
+      "condition_type_concept_id": 1
+    }
+  ]
+}

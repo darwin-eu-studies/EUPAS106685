@@ -1,0 +1,85 @@
+{
+  "cdm.person": [
+    {
+      "_comment": "male person that is old enough to enter, has long observation time, has a MDD,starts on SSRI for 30 days",
+      "person_id": 4,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1985,
+      "race_concept_id": 0,
+      "ethnicity_concept_id": 0
+    },
+    {
+      "_comment": "female person that is old enough to enter, has long observation time, has a MDD,starts on drug for 15 days, starts another drug on day 15 for 15 days",
+      "person_id": 5,
+      "gender_concept_id": 8532,
+      "year_of_birth": 1980,
+      "race_concept_id": 0,
+      "ethnicity_concept_id": 0
+    }
+  ],
+  "cdm.observation_period": [
+    {
+      "observation_period_id": 4,
+      "person_id": 4,
+      "observation_period_start_date": "2012-01-01",
+      "observation_period_end_date": "2016-01-01",
+      "period_type_concept_id": 0
+    },
+    {
+      "observation_period_id": 5,
+      "person_id": 5,
+      "observation_period_start_date": "2012-01-01",
+      "observation_period_end_date": "2016-01-01",
+      "period_type_concept_id": 0
+    }
+  ],
+  "cdm.drug_exposure": [
+    {
+      "drug_exposure_id": 4,
+      "person_id": 4,
+      "drug_concept_id": 797617,
+      "quantity": 60,
+      "days_supply": 30,
+      "drug_exposure_start_date": "2013-12-01",
+      "drug_exposure_end_date": "2013-12-31",
+      "drug_type_concept_id": 0
+    },
+    {
+      "drug_exposure_id": 5,
+      "person_id": 5,
+      "drug_concept_id": 797617,
+      "quantity": 30,
+      "days_supply": 15,
+      "drug_exposure_start_date": "2013-12-01",
+      "drug_exposure_end_date": "2013-12-15",
+      "drug_type_concept_id": 0
+    },
+    {
+      "_comment": "other Ads (bupropion) ",
+      "drug_exposure_id": 6,
+      "person_id": 5,
+      "drug_concept_id": 750982,
+      "quantity": 40,
+      "days_supply": 15,
+      "drug_exposure_start_date": "2013-12-16",
+      "drug_exposure_end_date": "2014-01-31",
+      "drug_type_concept_id": 0
+    }
+  ],
+  "cdm.condition_occurrence": [
+    {
+      "condition_occurrence_id": 4,
+      "person_id": 4,
+      "condition_concept_id": 4282316,
+      "condition_start_date": "2013-11-05",
+      "condition_type_concept_id": 1
+    },
+    {
+      "condition_occurrence_id": 5,
+      "person_id": 5,
+      "condition_concept_id": 4282316,
+      "condition_start_date": "2013-11-05",
+      "condition_type_concept_id": 1
+    }
+  ]
+}

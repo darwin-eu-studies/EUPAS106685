@@ -1,0 +1,59 @@
+{
+  "cdm.person": [
+    {
+      "_comment": "male patient who enters the cohort of interest and has drug of interest before MDD that is still active and then initiates a new drug with a gap of 6 days and duration of 20 days. Check the duration that is calculated is 20 days.",
+      "person_id": 4,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1965,
+      "race_concept_id": 0,
+      "ethnicity_concept_id": 0
+    }
+  ],
+  "cdm.observation_period": [
+    {
+      "observation_period_id": 4,
+      "person_id": 4,
+      "observation_period_start_date": "2012-01-01",
+      "observation_period_end_date": "2016-01-01",
+      "period_type_concept_id": 0
+    },
+    {
+      "observation_period_id": 5,
+      "person_id": 5,
+      "observation_period_start_date": "2012-01-01",
+      "observation_period_end_date": "2016-01-01",
+      "period_type_concept_id": 0
+    }
+  ],
+  "cdm.drug_exposure": [
+    {
+      "drug_exposure_id": 4,
+      "person_id": 4,
+      "drug_concept_id": 797617,
+      "quantity": 60,
+      "days_supply": 30,
+      "drug_exposure_start_date": "2013-11-01",
+      "drug_exposure_end_date": "2013-11-28",
+      "drug_type_concept_id": 0
+    },
+    {
+      "drug_exposure_id": 4,
+      "person_id": 4,
+      "drug_concept_id": 716968,
+      "quantity": 5,
+      "days_supply": 30,
+      "drug_exposure_start_date": "2013-12-01",
+      "drug_exposure_end_date": "2013-12-20",
+      "drug_type_concept_id": 0
+    }
+  ],
+  "cdm.condition_occurrence": [
+    {
+      "condition_occurrence_id": 4,
+      "person_id": 4,
+      "condition_concept_id": 4282316,
+      "condition_start_date": "2013-11-05",
+      "condition_type_concept_id": 1
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "cdm.person": [
+    {
+      "_comment": "Patient who enters the cohort of interest and has multiple drugs of interest that overlap. Check that the duration is equal to the end of the second minus the start of the first, i.e. no stockpiling is applied.",
+      "person_id": 4,
+      "gender_concept_id": 8507,
+      "year_of_birth": 1965,
+      "race_concept_id": 0,
+      "ethnicity_concept_id": 0
+    }
+  ],
+  "cdm.observation_period": [
+    {
+      "observation_period_id": 4,
+      "person_id": 4,
+      "observation_period_start_date": "2012-01-01",
+      "observation_period_end_date": "2016-01-01",
+      "period_type_concept_id": 0
+    },
+    {
+      "observation_period_id": 5,
+      "person_id": 5,
+      "observation_period_start_date": "2012-01-01",
+      "observation_period_end_date": "2016-01-01",
+      "period_type_concept_id": 0
+    }
+  ],
+  "cdm.drug_exposure": [
+    {
+      "drug_exposure_id": 4,
+      "person_id": 4,
+      "drug_concept_id": 19127044,
+      "quantity": 60,
+      "days_supply": 30,
+      "drug_exposure_start_date": "2013-11-11",
+      "drug_exposure_end_date": "2013-11-28",
+      "drug_type_concept_id": 0
+    },
+    {
+      "drug_exposure_id": 4,
+      "person_id": 4,
+      "drug_concept_id": 19127038,
+      "quantity": 30,
+      "days_supply": 30,
+      "drug_exposure_start_date": "2013-11-15",
+      "drug_exposure_end_date": "2013-12-11",
+      "drug_type_concept_id": 0
+    }
+  ],
+  "cdm.condition_occurrence": [
+    {
+      "condition_occurrence_id": 4,
+      "person_id": 4,
+      "condition_concept_id": 4282316,
+      "condition_start_date": "2013-11-05",
+      "condition_type_concept_id": 1
+    }
+  ]
+}

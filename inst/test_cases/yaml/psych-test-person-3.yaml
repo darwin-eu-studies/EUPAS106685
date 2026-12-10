@@ -1,0 +1,38 @@
+cdm.person:
+- person_id: 3
+  gender_concept_id: 8507
+  year_of_birth: 1965
+  race_concept_id: 0
+  ethnicity_concept_id: 0
+cdm.observation_period:
+# observation time ends on week 10
+- observation_period_id: 4
+  person_id: 3
+  observation_period_start_date: '2012-01-01'
+  observation_period_end_date: '2020-04-14'
+  period_type_concept_id: 0
+cdm.condition_occurrence:
+- condition_occurrence_id: 4
+  person_id: 3
+  condition_concept_id: 4282316
+  condition_start_date: '2020-01-01'
+  condition_type_concept_id: 1
+# start ssri for 2 weeks
+cdm.drug_exposure:
+- drug_exposure_id: 4
+  person_id: 3
+  drug_concept_id: 797617
+  quantity: 60
+  days_supply: 30
+  drug_exposure_start_date: '2020-02-01'
+  drug_exposure_end_date: '2020-02-14'
+  drug_type_concept_id: 0
+# start psycholeptic on week 7 for a duration of 3 weeks
+- drug_exposure_id: 5
+  person_id: 3
+  drug_concept_id: 19113034
+  quantity: 60
+  days_supply: 30
+  drug_exposure_start_date: '2020-03-21'
+  drug_exposure_end_date: '2020-04-14'
+  drug_type_concept_id: 0

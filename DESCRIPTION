@@ -1,0 +1,49 @@
+Package: P2C1008DUSMDD
+Title: Rates of occurrence of treatment-related intercurrent events in patients with major depressive disorder
+Version: 2.0.0
+Authors@R: c(
+  person(given = "DARWIN EU",
+         family = "Coordination Centre",
+         email = "enquiries@darwin-eu.org",
+         role = c("aut", "cre")))
+Author: DARWIN EU Coordination Centre
+Maintainer: DARWIN EU Coordination Centre <enquiries@darwin-eu.org>
+Description: Darwin Study P2C1008: A study of the first antidepressant after a major depression diagnosis, 
+  duration of treatment, quantity of the drug, switch of antidepressant or discontinuation.
+License: Apache License (>= 2)
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.1
+Depends:
+    R (>= 3.6.1),
+    CDMConnector (>= 1.3.0),
+Imports:
+    dplyr,
+    DBI,
+    glue,
+    zip,
+    log4r,
+    CodelistGenerator,
+    PatientProfiles,
+    jsonlite,
+    readr,
+    duckdb,
+    fs,
+    cli,
+    purrr,
+    stringr,
+    tidyr,
+    SqlRender,
+    checkmate,
+    withr,
+    yaml,
+    rlang,
+    snakecase
+Suggests: 
+    shiny,
+    DT,
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+Config/testthat/edition: 3
+VignetteBuilder: knitr
